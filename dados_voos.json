@@ -1,0 +1,152 @@
+{
+    "FL001": {
+        "chegada": "06:30",
+        "saída": "07:45",
+        "tamanho": "C"
+    },
+    "FL002": {
+        "chegada": "06:50",
+        "saída": "08:10",
+        "tamanho": "B"
+    },
+    "FL003": {
+        "chegada": "07:15",
+        "saída": "08:30",
+        "tamanho": "A"
+    },
+    "FL004": {
+        "chegada": "07:40",
+        "saída": "09:00",
+        "tamanho": "D"
+    },
+    "FL005": {
+        "chegada": "08:00",
+        "saída": "09:15",
+        "tamanho": "C"
+    },
+    "FL006": {
+        "chegada": "08:25",
+        "saída": "09:45",
+        "tamanho": "B"
+    },
+    "FL007": {
+        "chegada": "08:50",
+        "saída": "10:10",
+        "tamanho": "E"
+    },
+    "FL008": {
+        "chegada": "09:10",
+        "saída": "10:30",
+        "tamanho": "A"
+    },
+    "FL009": {
+        "chegada": "09:35",
+        "saída": "11:00",
+        "tamanho": "D"
+    },
+    "FL010": {
+        "chegada": "10:00",
+        "saída": "11:20",
+        "tamanho": "C"
+    },
+    "FL011": {
+        "chegada": "10:25",
+        "saída": "11:45",
+        "tamanho": "B"
+    },
+    "FL012": {
+        "chegada": "10:50",
+        "saída": "12:15",
+        "tamanho": "F"
+    },
+    "FL013": {
+        "chegada": "11:15",
+        "saída": "12:30",
+        "tamanho": "A"
+    },
+    "FL014": {
+        "chegada": "11:40",
+        "saída": "13:00",
+        "tamanho": "D"
+    },
+    "FL015": {
+        "chegada": "12:00",
+        "saída": "13:20",
+        "tamanho": "C"
+    },
+    "FL016": {
+        "chegada": "12:25",
+        "saída": "13:45",
+        "tamanho": "E"
+    },
+    "FL017": {
+        "chegada": "12:50",
+        "saída": "14:10",
+        "tamanho": "B"
+    },
+    "FL018": {
+        "chegada": "13:15",
+        "saída": "14:40",
+        "tamanho": "A"
+    },
+    "FL019": {
+        "chegada": "13:40",
+        "saída": "15:00",
+        "tamanho": "D"
+    },
+    "FL020": {
+        "chegada": "14:00",
+        "saída": "15:20",
+        "tamanho": "C"
+    },
+    "FL021": {
+        "chegada": "14:25",
+        "saída": "15:45",
+        "tamanho": "F"
+    },
+    "FL022": {
+        "chegada": "14:50",
+        "saída": "16:10",
+        "tamanho": "B"
+    },
+    "FL023": {
+        "chegada": "15:15",
+        "saída": "16:30",
+        "tamanho": "A"
+    },
+    "FL024": {
+        "chegada": "15:40",
+        "saída": "17:00",
+        "tamanho": "E"
+    },
+    "FL025": {
+        "chegada": "16:00",
+        "saída": "17:20",
+        "tamanho": "D"
+    },
+    "FL026": {
+        "chegada": "16:25",
+        "saída": "17:45",
+        "tamanho": "C"
+    },
+    "FL027": {
+        "chegada": "16:50",
+        "saída": "18:10",
+        "tamanho": "B"
+    },
+    "FL028": {
+        "chegada": "17:15",
+        "saída": "18:30",
+        "tamanho": "F"
+    },
+    "FL029": {
+        "chegada": "17:40",
+        "saída": "19:00",
+        "tamanho": "A"
+    },
+    "FL030": {
+        "chegada": "18:00",
+        "saída": "19:20",
+        "tamanho": "D"
+    }
+}
